@@ -11,6 +11,7 @@ The learning material is divided into 5 detailed Jupyter Notebooks:
 3. **`03_lcel_and_structured_output.ipynb`**: Extract highly structured data from unstructured text using Pydantic schemas and `.with_structured_output(...)` for text rewriting and validation.
 4. **`04_agents_and_tools.ipynb`**: Define custom tools using the `@tool` decorator and run dynamic reasoning loops using modern tool-calling agents (`create_tool_calling_agent` + `AgentExecutor`).
 5. **`05_advanced_integrations.ipynb`**: Deploy chains as REST APIs via LangServe, trace execution with LangSmith, and integrate Whisper/TTS for voice processing.
+6. **`06_retrieval_augmented_generation.ipynb`**: Load, split, embed, and retrieve data using local FAISS vector stores and local embeddings for Retrieval-Augmented Generation (RAG).
 
 ---
 

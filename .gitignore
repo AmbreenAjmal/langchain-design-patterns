@@ -22,6 +22,7 @@ __pycache__/
 *.mp3
 welcome_audio.mp3
 random_audio.mp3
+khyber_spice_policy.txt
 
 # IDEs
 .vscode/
