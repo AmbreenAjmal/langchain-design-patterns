@@ -1,0 +1,29 @@
+# Virtual Environment
+venv/
+ENV/
+env/
+
+# Environment Variables
+.env
+.env.local
+
+# Python Cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+
+# Jupyter Notebook Cache
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/
+
+# Local media / outputs
+*.mp3
+welcome_audio.mp3
+random_audio.mp3
+
+# IDEs
+.vscode/
+.idea/
+.DS_Store
